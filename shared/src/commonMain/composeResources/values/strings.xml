@@ -1,0 +1,152 @@
+<resources>
+    <string name="brand">OMNi</string>
+    <string name="title">My Impact History</string>
+    <string name="subtitle">Your recorded impacts over time</string>
+    <string name="week">This Week</string>
+    <string name="month">This Month</string>
+    <string name="season">This Season</string>
+    <string name="total">Total impacts</string>
+    <string name="high_impacts">High impacts</string>
+    <string name="last">Last session</string>
+    <string name="score">OBLS score</string>
+    <string name="all_sessions">All Sessions</string>
+    <string name="practices">Practices</string>
+    <string name="games">Games</string>
+    <string name="practice">Practice</string>
+    <string name="game">Game</string>
+    <string name="chart">Impacts by Session</string>
+    <string name="chart_caption">Impact count per session</string>
+    <string name="chart_hint">Tap a bar to see the session</string>
+    <string name="recent">Recent Sessions</string>
+    <string name="empty_chart">No sessions yet</string>
+    <string name="empty_recent">No sessions recorded</string>
+    <string name="empty_body">Connect your device and load impacts to start building your trend.</string>
+    <string name="no_sessions">No sessions</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="med">Med</string>
+    <string name="high">High</string>
+    <string name="severity">Severity breakdown</string>
+    <string name="close">Close</string>
+    <string name="open_session">Open session</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="device">Bluetooth</string>
+    <string name="more">More options</string>
+    <string name="device_status">No device connected</string>
+    <string name="back">Back</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Try again</string>
+    <string name="load_failed">Couldn’t load session history.</string>
+    <string name="session_missing">Session unavailable</string>
+    <string name="impacts">impacts</string>
+    <string name="missing">—</string>
+    <string name="last_date">Impacts · %1$s</string>
+    <string name="type_date">%1$s · %2$s</string>
+    <string name="session_meta">%1$s · %2$s · %3$s</string>
+    <string name="team_meta">%1$s | %2$s</string>
+    <string name="date_time">%1$s | %2$s</string>
+    <string name="short_date">%1$s %2$d</string>
+    <string name="full_date">%1$s, %2$d</string>
+    <string name="range_same">%1$d–%2$d %3$s</string>
+    <string name="range_long">%1$s – %2$s</string>
+    <string name="time_value">%1$d:%2$s %3$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="count_severity">%1$d %2$s</string>
+    <string name="chart_session">%1$s, %2$d impacts</string>
+    <string-array name="months">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </string-array>
+    <string name="chart_session_count">%1$d impacts</string>
+    <string name="view_all">View all</string>
+    <string name="logout">Logout</string>
+    <string name="logged_out">You’re logged out</string>
+    <string name="enter_demo">Open demo</string>
+    <string name="session_details">Session Details</string>
+    <string name="this_session">This session</string>
+    <string name="session_range">%1$s · %2$s–%3$s</string>
+    <string name="helmet_name">Helmet: %1$s</string>
+    <string name="hms_time">%1$d:%2$s:%3$s</string>
+    <string name="hm_time">%1$d:%2$s</string>
+    <string name="period_time">%1$s %2$s</string>
+    <string name="impact_timeline">Impact Timeline</string>
+    <string name="timeline_hint">Tap a dot or numbered group to view impacts</string>
+    <string name="timeline_group">%1$d impacts · %2$s</string>
+    <string name="impact_list">Impacts</string>
+    <string name="newest_first">Most recent first</string>
+    <string name="view_all_count">View all %1$d</string>
+    <string name="severity_heading">Severity</string>
+    <string name="impact_time">Time</string>
+    <string name="location">Location</string>
+    <string name="peak_g">Peak G</string>
+    <string name="g_value">%1$d g</string>
+    <string name="impact_locations">Impact Locations</string>
+    <string name="most_recorded">Most recorded impacts: %1$s</string>
+    <string name="view_map">View location map</string>
+    <string name="rotate_head">Drag to rotate the head</string>
+    <string name="reset_head">Reset to impact position</string>
+    <string name="impact_details">Impact Details</string>
+    <string name="detail_failed">Couldn’t load session details.</string>
+    <string name="delete_session">Delete session</string>
+    <string name="delete_prompt">Remove %1$s from your sessions?</string>
+    <string name="delete_action">Delete</string>
+    <string name="delete_failed">Couldn’t delete this session. Try again.</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="zone_rear">Rear</string>
+    <string name="zone_front">Front</string>
+    <string name="zone_top">Top</string>
+    <string name="zone_left">Left side</string>
+    <string name="zone_right">Right side</string>
+    <string name="no_impacts">No impacts recorded</string>
+    <string name="refresh_failed">Couldn’t update filters. Showing previous results.</string>
+    <string name="chart_axis_label">%1$s\n%2$s</string>
+    <string name="session_back">Session</string>
+    <string name="session_heading">SESSION</string>
+    <string name="impact_location">Impact Location</string>
+    <string name="impact_severity">%1$s impact</string>
+    <string name="impact_recorded">Impact recorded</string>
+    <string name="helmet">Helmet</string>
+    <string name="head_gestures">Drag to rotate · Pinch to zoom</string>
+    <string name="head_zoom_accessibility">Drag to rotate the head, pinch to zoom</string>
+    <string name="impact_missing">Impact unavailable</string>
+    <string name="impact_failed">Couldn’t load impact details.</string>
+    <string name="obls_short">OBLS</string>
+    <string name="auc">AUC</string>
+    <string name="about_metric">About %1$s</string>
+    <string name="peak_explanation">Maximum acceleration recorded for this impact, measured in g.</string>
+    <string name="obls_explanation">The impact score supplied by the device or service. The current value is demo data.</string>
+    <string name="auc_explanation">Area under the acceleration curve. The current value is demo data.</string>
+    <string name="impact_spike">Impact Spike</string>
+    <string name="acceleration_caption">Acceleration over time</string>
+    <string name="acceleration_axis">Acceleration (g)</string>
+    <string name="time_axis">Time (ms)</string>
+    <string name="spike_description">Acceleration over time, peak %1$s</string>
+    <string name="notes">Notes</string>
+    <string name="notes_hint">Pick how you felt below</string>
+    <string name="feeling_prompt">How did you feel?</string>
+    <string name="feeling_fine">Felt fine</string>
+    <string name="feeling_headache">Slight headache</string>
+    <string name="feeling_dizzy">Dizzy</string>
+    <string name="feeling_nausea">Nausea</string>
+    <string name="feeling_other">Other</string>
+    <string name="professional_diagnosis">Concussion diagnosed by a healthcare professional</string>
+    <string name="athlete_reported">Reported by the athlete or parent</string>
+    <string name="save_note">Save Note</string>
+    <string name="note_saving">Saving…</string>
+    <string name="note_saved">Note saved</string>
+    <string name="note_save_failed">Couldn’t save your note. Your changes are kept. Try again.</string>
+    <string name="other_feeling_label">Describe how you felt</string>
+    <string name="other_feeling_hint">Write your own note…</string>
+</resources>
